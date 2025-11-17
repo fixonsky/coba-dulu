@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce</title>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+}
+
+#products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.product {
+    background: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+button {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+button:hover {
+    background: #218838;
+}
+
+    </style>
+</head>
+<body>
+    <h1>E-Commerce</h1>
+    <p>Saldo: <span id="balance">Loading...</span></p>
+    <h2>Produk</h2>
+    <div id="products"></div>
+
+    <script>
+        const userId = 'user123'; // Simulasi user ID
+
+async function fetchUser() {
+    const res = await fetch(`http://localhost:5000/user/${userId}`);
+    const data = await res.json();
+    document.getElementById('balance').innerText = data.balance;
+}
+
+async function fetchProducts() {
+    const res = await fetch('http://localhost:5000/products');
+    const products = await res.json();
+    const container = document.getElementById('products');
+    container.innerHTML = '';
+
+    products.forEach(product => {
+        const div = document.createElement('div');
+        div.className = 'product';
+        div.innerHTML = `
+            <p>${product.name} - $${product.price}</p>
+            <button onclick="buyProduct('${product._id}')">Beli</button>
+        `;
+        container.appendChild(div);
+    });
+}
+
+async function buyProduct(productId) {
+    const res = await fetch('http://localhost:5000/purchase', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ buyerId: userId, productId })
+    });
+    const data = await res.json();
+    alert(data.message);
+    fetchUser();
+}
+
+fetchUser();
+fetchProducts();
+
+    </script>
+</body>
+</html>

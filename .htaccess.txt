@@ -1,0 +1,11 @@
+RewriteEngine On
+RewriteBase /TUGAS_AKHIR_KESYA/
+
+# Redirect untuk form_katalog2
+RewriteRule ^form_katalog2\.php$ pages/form_katalog2.php [L]
+
+# Redirect untuk katalog_kostum
+RewriteRule ^katalog_kostum\.php$ pages/katalog_kostum.php [L]
+
+# Fallback untuk 404 error
+ErrorDocument 404 /TUGAS_AKHIR_KESYA/404.php

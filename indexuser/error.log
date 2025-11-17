@@ -1,0 +1,1223 @@
+[18-Aug-2025 07:37:48 UTC] === Submit Rating Debug ===
+[18-Aug-2025 07:37:48 UTC] POST data: Array
+(
+    [transaction_id] => HFP045
+    [provider_id] => 42
+    [item_id] => 330
+    [costume_name] => Cosplay Kokushibo Demon Slayer
+    [rating] => 4
+    [review_text] => bagus
+)
+
+[18-Aug-2025 07:37:48 UTC] Session data: Array
+(
+    [id_user] => 61
+    [email] => d1031201023@student.untan.ac.id
+    [id_level] => 4
+    [user_type] => akun_toko
+    [cart] => Array
+        (
+            [61] => Array
+                (
+                    [201_M] => Array
+                        (
+                            [product_id] => 201
+                            [quantity] => 1
+                            [size] => M
+                        )
+
+                )
+
+        )
+
+    [added_product_size] => M
+)
+
+[18-Aug-2025 07:37:48 UTC] Attempting to get database connection...
+[18-Aug-2025 07:37:48 UTC] Database connection successful
+[18-Aug-2025 07:37:48 UTC] Database test query successful
+[18-Aug-2025 07:37:48 UTC] Creating reviews table...
+[18-Aug-2025 07:37:48 UTC] Reviews table created/verified successfully
+[18-Aug-2025 07:37:48 UTC] Input validation - transaction_id: HFP045, item_id: 330, rating: 4
+[18-Aug-2025 07:37:48 UTC] Input validation passed
+[18-Aug-2025 07:37:48 UTC] Getting product data...
+[18-Aug-2025 07:37:48 UTC] Binding parameters: transaction_id=HFP045, item_id=330, user_id=61
+[18-Aug-2025 07:37:48 UTC] Product query result: Array
+(
+    [id_produk] => 196
+    [username] => dmasiv
+)
+
+[18-Aug-2025 07:37:48 UTC] Product data retrieved - product_id: 196, username: dmasiv
+[18-Aug-2025 07:37:48 UTC] Checking existing review...
+[18-Aug-2025 07:37:48 UTC] Review exists check: false
+[18-Aug-2025 07:37:48 UTC] Inserting new review...
+[18-Aug-2025 07:37:48 UTC] Insert parameters: product_id=196, user_id=61, transaction_id=HFP045, item_id=330, username=dmasiv, rating=4
+[18-Aug-2025 07:37:48 UTC] Insert affected rows: 1
+[18-Aug-2025 07:37:48 UTC] SUCCESS: Review inserted successfully
+[18-Aug-2025 07:37:48 UTC] === Submit Rating Debug End ===
+[18-Aug-2025 07:40:07 UTC] === Submit Rating Debug ===
+[18-Aug-2025 07:40:07 UTC] POST data: Array
+(
+    [transaction_id] => ANU358
+    [provider_id] => 42
+    [item_id] => 325
+    [costume_name] => Baju adat dayak perempuan
+    [rating] => 3
+    [review_text] => bagusssssssss
+)
+
+[18-Aug-2025 07:40:07 UTC] Session data: Array
+(
+    [id_user] => 61
+    [email] => d1031201023@student.untan.ac.id
+    [id_level] => 4
+    [user_type] => akun_toko
+    [cart] => Array
+        (
+            [61] => Array
+                (
+                    [201_M] => Array
+                        (
+                            [product_id] => 201
+                            [quantity] => 1
+                            [size] => M
+                        )
+
+                )
+
+        )
+
+    [added_product_size] => M
+)
+
+[18-Aug-2025 07:40:07 UTC] Attempting to get database connection...
+[18-Aug-2025 07:40:07 UTC] Database connection successful
+[18-Aug-2025 07:40:07 UTC] Database test query successful
+[18-Aug-2025 07:40:07 UTC] Creating reviews table...
+[18-Aug-2025 07:40:07 UTC] Reviews table created/verified successfully
+[18-Aug-2025 07:40:07 UTC] Input validation - transaction_id: ANU358, item_id: 325, rating: 3
+[18-Aug-2025 07:40:07 UTC] Input validation passed
+[18-Aug-2025 07:40:07 UTC] Getting product data...
+[18-Aug-2025 07:40:07 UTC] Binding parameters: transaction_id=ANU358, item_id=325, user_id=61
+[18-Aug-2025 07:40:07 UTC] Product query result: Array
+(
+    [id_produk] => 201
+    [username] => tangga
+)
+
+[18-Aug-2025 07:40:07 UTC] Product data retrieved - product_id: 201, username: tangga
+[18-Aug-2025 07:40:07 UTC] Checking existing review...
+[18-Aug-2025 07:40:07 UTC] Review exists check: false
+[18-Aug-2025 07:40:07 UTC] Inserting new review...
+[18-Aug-2025 07:40:07 UTC] Insert parameters: product_id=201, user_id=61, transaction_id=ANU358, item_id=325, username=tangga, rating=3
+[18-Aug-2025 07:40:07 UTC] Insert affected rows: 1
+[18-Aug-2025 07:40:07 UTC] SUCCESS: Review inserted successfully
+[18-Aug-2025 07:40:07 UTC] === Submit Rating Debug End ===
+[18-Aug-2025 08:14:27 UTC] PHP Fatal error:  Uncaught Error: Unsupported operand types in C:\AppServ\www\TUGAS_AKHIR_KESYA\indexuser\profile.php:410
+Stack trace:
+#0 {main}
+  thrown in C:\AppServ\www\TUGAS_AKHIR_KESYA\indexuser\profile.php on line 410
+[18-Aug-2025 08:22:27 UTC] PHP Fatal error:  Uncaught Error: Unsupported operand types in C:\AppServ\www\TUGAS_AKHIR_KESYA\indexuser\profile.php:370
+Stack trace:
+#0 {main}
+  thrown in C:\AppServ\www\TUGAS_AKHIR_KESYA\indexuser\profile.php on line 370
+[18-Aug-2025 09:05:51 UTC] === Submit Rating Debug ===
+[18-Aug-2025 09:05:51 UTC] POST data: Array
+(
+    [transaction_id] => QXZ037
+    [provider_id] => 42
+    [item_id] => 343
+    [costume_name] => Cosplay Momobami Ririka Kakegurui
+    [rating] => 4
+    [review_text] => lumayan
+)
+
+[18-Aug-2025 09:05:51 UTC] Session data: Array
+(
+    [id_user] => 61
+    [email] => d1031201023@student.untan.ac.id
+    [id_level] => 4
+    [user_type] => akun_toko
+    [cart] => Array
+        (
+            [61] => Array
+                (
+                )
+
+        )
+
+    [added_product_size] => M
+)
+
+[18-Aug-2025 09:05:51 UTC] Attempting to get database connection...
+[18-Aug-2025 09:05:51 UTC] Database connection successful
+[18-Aug-2025 09:05:51 UTC] Database test query successful
+[18-Aug-2025 09:05:51 UTC] Creating reviews table...
+[18-Aug-2025 09:05:51 UTC] Reviews table created/verified successfully
+[18-Aug-2025 09:05:51 UTC] Input validation - transaction_id: QXZ037, item_id: 343, rating: 4
+[18-Aug-2025 09:05:51 UTC] Input validation passed
+[18-Aug-2025 09:05:51 UTC] Getting product data...
+[18-Aug-2025 09:05:51 UTC] Binding parameters: transaction_id=QXZ037, item_id=343, user_id=61
+[18-Aug-2025 09:05:51 UTC] Product query result: Array
+(
+    [id_produk] => 200
+    [username] => seasons
+)
+
+[18-Aug-2025 09:05:51 UTC] Product data retrieved - product_id: 200, username: seasons
+[18-Aug-2025 09:05:51 UTC] Checking existing review...
+[18-Aug-2025 09:05:51 UTC] Review exists check: false
+[18-Aug-2025 09:05:51 UTC] Inserting new review...
+[18-Aug-2025 09:05:51 UTC] Insert parameters: product_id=200, user_id=61, transaction_id=QXZ037, item_id=343, username=seasons, rating=4
+[18-Aug-2025 09:05:51 UTC] Insert affected rows: 1
+[18-Aug-2025 09:05:51 UTC] SUCCESS: Review inserted successfully
+[18-Aug-2025 09:05:51 UTC] === Submit Rating Debug End ===
+[18-Aug-2025 09:19:41 UTC] === Submit Rating Debug ===
+[18-Aug-2025 09:19:41 UTC] POST data: Array
+(
+    [transaction_id] => RDW753
+    [provider_id] => 42
+    [item_id] => 344
+    [costume_name] => Baju adat dayak perempuan
+    [rating] => 1
+    [review_text] => bohonggg
+)
+
+[18-Aug-2025 09:19:41 UTC] Session data: Array
+(
+    [id_user] => 62
+    [email] => d1041201022@student.untan.ac.id
+    [id_level] => 4
+    [user_type] => akun_toko
+    [cart] => Array
+        (
+            [62] => Array
+                (
+                )
+
+        )
+
+    [added_product_size] => M
+)
+
+[18-Aug-2025 09:19:41 UTC] Attempting to get database connection...
+[18-Aug-2025 09:19:41 UTC] Database connection successful
+[18-Aug-2025 09:19:41 UTC] Database test query successful
+[18-Aug-2025 09:19:41 UTC] Creating reviews table...
+[18-Aug-2025 09:19:41 UTC] Reviews table created/verified successfully
+[18-Aug-2025 09:19:41 UTC] Input validation - transaction_id: RDW753, item_id: 344, rating: 1
+[18-Aug-2025 09:19:41 UTC] Input validation passed
+[18-Aug-2025 09:19:41 UTC] Getting product data...
+[18-Aug-2025 09:19:41 UTC] ERROR: Prepare failed for product query: Unknown column 'up.username' in 'field list'
+[18-Aug-2025 09:26:37 UTC] === Submit Rating Debug ===
+[18-Aug-2025 09:26:37 UTC] POST data: Array
+(
+    [transaction_id] => RDW753
+    [provider_id] => 42
+    [item_id] => 344
+    [costume_name] => Baju adat dayak perempuan
+    [rating] => 1
+    [review_text] => jelek
+)
+
+[18-Aug-2025 09:26:37 UTC] Session data: Array
+(
+    [id_user] => 62
+    [email] => d1041201022@student.untan.ac.id
+    [id_level] => 4
+    [user_type] => akun_toko
+    [cart] => Array
+        (
+            [62] => Array
+                (
+                )
+
+        )
+
+    [added_product_size] => M
+)
+
+[18-Aug-2025 09:26:37 UTC] Attempting to get database connection...
+[18-Aug-2025 09:26:37 UTC] Database connection successful
+[18-Aug-2025 09:26:37 UTC] Database test query successful
+[18-Aug-2025 09:26:37 UTC] Creating user_profiles table...
+[18-Aug-2025 09:26:37 UTC] User_profiles table created/verified successfully
+[18-Aug-2025 09:26:37 UTC] Creating reviews table...
+[18-Aug-2025 09:26:37 UTC] Reviews table created/verified successfully
+[18-Aug-2025 09:26:37 UTC] Input validation - transaction_id: RDW753, item_id: 344, rating: 1
+[18-Aug-2025 09:26:37 UTC] Input validation passed
+[18-Aug-2025 09:26:37 UTC] User_profiles table exists: true
+[18-Aug-2025 09:26:37 UTC] Getting product data...
+[18-Aug-2025 09:26:37 UTC] ERROR: Prepare failed for product query: Unknown column 'up.id_user' in 'on clause'
+[18-Aug-2025 09:26:37 UTC] Query being prepared: SELECT 
+                                ti.id_produk, 
+                                COALESCE(up.username, up.name, t.nama_lengkap, CONCAT('User_', t.id_user)) as username
+                            FROM transaksi_items ti
+                            JOIN transaksi t ON ti.id_transaksi = t.id_transaksi
+                            LEFT JOIN user_profiles up ON t.id_user = up.id_user
+                            WHERE ti.id_transaksi = ? AND ti.id_item = ? AND t.id_user = ?
+[18-Aug-2025 09:26:43 UTC] === Submit Rating Debug ===
+[18-Aug-2025 09:26:43 UTC] POST data: Array
+(
+    [transaction_id] => RDW753
+    [provider_id] => 42
+    [item_id] => 344
+    [costume_name] => Baju adat dayak perempuan
+    [rating] => 1
+    [review_text] => jelek
+)
+
+[18-Aug-2025 09:26:43 UTC] Session data: Array
+(
+    [id_user] => 62
+    [email] => d1041201022@student.untan.ac.id
+    [id_level] => 4
+    [user_type] => akun_toko
+    [cart] => Array
+        (
+            [62] => Array
+                (
+                )
+
+        )
+
+    [added_product_size] => M
+)
+
+[18-Aug-2025 09:26:43 UTC] Attempting to get database connection...
+[18-Aug-2025 09:26:43 UTC] Database connection successful
+[18-Aug-2025 09:26:43 UTC] Database test query successful
+[18-Aug-2025 09:26:43 UTC] Creating user_profiles table...
+[18-Aug-2025 09:26:43 UTC] User_profiles table created/verified successfully
+[18-Aug-2025 09:26:43 UTC] Creating reviews table...
+[18-Aug-2025 09:26:43 UTC] Reviews table created/verified successfully
+[18-Aug-2025 09:26:43 UTC] Input validation - transaction_id: RDW753, item_id: 344, rating: 1
+[18-Aug-2025 09:26:43 UTC] Input validation passed
+[18-Aug-2025 09:26:43 UTC] User_profiles table exists: true
+[18-Aug-2025 09:26:43 UTC] Getting product data...
+[18-Aug-2025 09:26:43 UTC] ERROR: Prepare failed for product query: Unknown column 'up.id_user' in 'on clause'
+[18-Aug-2025 09:26:43 UTC] Query being prepared: SELECT 
+                                ti.id_produk, 
+                                COALESCE(up.username, up.name, t.nama_lengkap, CONCAT('User_', t.id_user)) as username
+                            FROM transaksi_items ti
+                            JOIN transaksi t ON ti.id_transaksi = t.id_transaksi
+                            LEFT JOIN user_profiles up ON t.id_user = up.id_user
+                            WHERE ti.id_transaksi = ? AND ti.id_item = ? AND t.id_user = ?
+[18-Aug-2025 09:30:08 UTC] === Submit Rating Debug ===
+[18-Aug-2025 09:30:08 UTC] POST data: Array
+(
+    [transaction_id] => RDW753
+    [provider_id] => 42
+    [item_id] => 344
+    [costume_name] => Baju adat dayak perempuan
+    [rating] => 1
+    [review_text] => jeleek
+)
+
+[18-Aug-2025 09:30:08 UTC] Session data: Array
+(
+    [id_user] => 62
+    [email] => d1041201022@student.untan.ac.id
+    [id_level] => 4
+    [user_type] => akun_toko
+    [cart] => Array
+        (
+            [62] => Array
+                (
+                )
+
+        )
+
+    [added_product_size] => M
+)
+
+[18-Aug-2025 09:30:08 UTC] Attempting to get database connection...
+[18-Aug-2025 09:30:08 UTC] Database connection successful
+[18-Aug-2025 09:30:08 UTC] Database test query successful
+[18-Aug-2025 09:30:08 UTC] Creating reviews table...
+[18-Aug-2025 09:30:08 UTC] Reviews table created/verified successfully
+[18-Aug-2025 09:30:08 UTC] Input validation - transaction_id: RDW753, item_id: 344, rating: 1
+[18-Aug-2025 09:30:08 UTC] Input validation passed
+[18-Aug-2025 09:30:08 UTC] User_profiles table exists: true
+[18-Aug-2025 09:30:08 UTC] User_profiles columns: id, user_id, username, name, birth_date, gender, profile_photo
+[18-Aug-2025 09:30:08 UTC] Getting product data...
+[18-Aug-2025 09:30:08 UTC] Using query: SELECT 
+                                ti.id_produk, 
+                                COALESCE(up.username, up.name, t.nama_lengkap, CONCAT('User_', t.id_user)) as username
+                            FROM transaksi_items ti
+                            JOIN transaksi t ON ti.id_transaksi = t.id_transaksi
+                            LEFT JOIN user_profiles up ON t.id_user = up.user_id
+                            WHERE ti.id_transaksi = ? AND ti.id_item = ? AND t.id_user = ?
+[18-Aug-2025 09:30:08 UTC] Binding parameters: transaction_id=RDW753, item_id=344, user_id=62
+[18-Aug-2025 09:30:08 UTC] Product query result: Array
+(
+    [id_produk] => 201
+    [username] => nadin_amizah
+)
+
+[18-Aug-2025 09:30:08 UTC] Product data retrieved - product_id: 201, username: nadin_amizah
+[18-Aug-2025 09:30:08 UTC] Checking existing review...
+[18-Aug-2025 09:30:08 UTC] Review exists check: false
+[18-Aug-2025 09:30:08 UTC] Inserting new review...
+[18-Aug-2025 09:30:08 UTC] Insert parameters: product_id=201, user_id=62, transaction_id=RDW753, item_id=344, username=nadin_amizah, rating=1
+[18-Aug-2025 09:30:08 UTC] Insert affected rows: 1
+[18-Aug-2025 09:30:08 UTC] SUCCESS: Review inserted successfully
+[18-Aug-2025 09:30:08 UTC] === Submit Rating Debug End ===
+[18-Aug-2025 09:45:07 UTC] === Submit Rating Debug ===
+[18-Aug-2025 09:45:07 UTC] POST data: Array
+(
+    [transaction_id] => DQL863
+    [provider_id] => 42
+    [item_id] => 345
+    [costume_name] => Kostum Adat Bali untuk pria
+    [rating] => 5
+    [review_text] => sesuai
+)
+
+[18-Aug-2025 09:45:07 UTC] Session data: Array
+(
+    [id_user] => 62
+    [email] => d1041201022@student.untan.ac.id
+    [id_level] => 4
+    [user_type] => akun_toko
+    [cart] => Array
+        (
+            [62] => Array
+                (
+                )
+
+        )
+
+    [added_product_size] => L
+)
+
+[18-Aug-2025 09:45:07 UTC] Attempting to get database connection...
+[18-Aug-2025 09:45:07 UTC] Database connection successful
+[18-Aug-2025 09:45:07 UTC] Database test query successful
+[18-Aug-2025 09:45:07 UTC] Creating reviews table...
+[18-Aug-2025 09:45:07 UTC] Reviews table created/verified successfully
+[18-Aug-2025 09:45:07 UTC] Input validation - transaction_id: DQL863, item_id: 345, rating: 5
+[18-Aug-2025 09:45:07 UTC] Input validation passed
+[18-Aug-2025 09:45:07 UTC] User_profiles table exists: true
+[18-Aug-2025 09:45:07 UTC] User_profiles columns: id, user_id, username, name, birth_date, gender, profile_photo
+[18-Aug-2025 09:45:07 UTC] Getting product data...
+[18-Aug-2025 09:45:07 UTC] Using query: SELECT 
+                                ti.id_produk, 
+                                COALESCE(up.username, up.name, t.nama_lengkap, CONCAT('User_', t.id_user)) as username
+                            FROM transaksi_items ti
+                            JOIN transaksi t ON ti.id_transaksi = t.id_transaksi
+                            LEFT JOIN user_profiles up ON t.id_user = up.user_id
+                            WHERE ti.id_transaksi = ? AND ti.id_item = ? AND t.id_user = ?
+[18-Aug-2025 09:45:07 UTC] Binding parameters: transaction_id=DQL863, item_id=345, user_id=62
+[18-Aug-2025 09:45:07 UTC] Product query result: Array
+(
+    [id_produk] => 199
+    [username] => nadin_amizah
+)
+
+[18-Aug-2025 09:45:07 UTC] Product data retrieved - product_id: 199, username: nadin_amizah
+[18-Aug-2025 09:45:07 UTC] Checking existing review...
+[18-Aug-2025 09:45:07 UTC] Review exists check: false
+[18-Aug-2025 09:45:07 UTC] Inserting new review...
+[18-Aug-2025 09:45:07 UTC] Insert parameters: product_id=199, user_id=62, transaction_id=DQL863, item_id=345, username=nadin_amizah, rating=5
+[18-Aug-2025 09:45:07 UTC] Insert affected rows: 1
+[18-Aug-2025 09:45:07 UTC] SUCCESS: Review inserted successfully
+[18-Aug-2025 09:45:07 UTC] === Submit Rating Debug End ===
+[18-Aug-2025 17:02:04 UTC] === Submit Rating Debug ===
+[18-Aug-2025 17:02:04 UTC] POST data: Array
+(
+    [transaction_id] => OBN364
+    [provider_id] => 42
+    [item_id] => 347
+    [costume_name] => Baju adat dayak perempuan
+    [rating] => 4
+    [review_text] => lumayan bagus
+)
+
+[18-Aug-2025 17:02:04 UTC] Session data: Array
+(
+    [id_user] => 62
+    [email] => d1041201022@student.untan.ac.id
+    [id_level] => 4
+    [user_type] => akun_toko
+    [cart] => Array
+        (
+            [62] => Array
+                (
+                )
+
+        )
+
+    [added_product_size] => M
+)
+
+[18-Aug-2025 17:02:04 UTC] Attempting to get database connection...
+[18-Aug-2025 17:02:04 UTC] Database connection successful
+[18-Aug-2025 17:02:04 UTC] Database test query successful
+[18-Aug-2025 17:02:04 UTC] Creating reviews table...
+[18-Aug-2025 17:02:04 UTC] Reviews table created/verified successfully
+[18-Aug-2025 17:02:04 UTC] Input validation - transaction_id: OBN364, item_id: 347, rating: 4
+[18-Aug-2025 17:02:04 UTC] Input validation passed
+[18-Aug-2025 17:02:04 UTC] User_profiles table exists: true
+[18-Aug-2025 17:02:04 UTC] User_profiles columns: id, user_id, username, name, birth_date, gender, profile_photo
+[18-Aug-2025 17:02:04 UTC] Getting product data...
+[18-Aug-2025 17:02:04 UTC] Using query: SELECT 
+                                ti.id_produk, 
+                                COALESCE(up.username, up.name, t.nama_lengkap, CONCAT('User_', t.id_user)) as username
+                            FROM transaksi_items ti
+                            JOIN transaksi t ON ti.id_transaksi = t.id_transaksi
+                            LEFT JOIN user_profiles up ON t.id_user = up.user_id
+                            WHERE ti.id_transaksi = ? AND ti.id_item = ? AND t.id_user = ?
+[18-Aug-2025 17:02:04 UTC] Binding parameters: transaction_id=OBN364, item_id=347, user_id=62
+[18-Aug-2025 17:02:04 UTC] Product query result: Array
+(
+    [id_produk] => 201
+    [username] => nadin_amizah
+)
+
+[18-Aug-2025 17:02:04 UTC] Product data retrieved - product_id: 201, username: nadin_amizah
+[18-Aug-2025 17:02:04 UTC] Checking existing review...
+[18-Aug-2025 17:02:04 UTC] Review exists check: false
+[18-Aug-2025 17:02:04 UTC] Inserting new review...
+[18-Aug-2025 17:02:04 UTC] Insert parameters: product_id=201, user_id=62, transaction_id=OBN364, item_id=347, username=nadin_amizah, rating=4
+[18-Aug-2025 17:02:04 UTC] Insert affected rows: 1
+[18-Aug-2025 17:02:04 UTC] SUCCESS: Review inserted successfully
+[18-Aug-2025 17:02:04 UTC] === Submit Rating Debug End ===
+[19-Aug-2025 04:25:04 UTC] === Submit Rating Debug ===
+[19-Aug-2025 04:25:04 UTC] POST data: Array
+(
+    [transaction_id] => EDI981
+    [provider_id] => 42
+    [item_id] => 349
+    [costume_name] => Baju adat dayak perempuan
+    [rating] => 5
+    [review_text] => sangat bagus
+)
+
+[19-Aug-2025 04:25:04 UTC] Session data: Array
+(
+    [id_user] => 62
+    [email] => d1041201022@student.untan.ac.id
+    [id_level] => 4
+    [user_type] => akun_toko
+    [cart] => Array
+        (
+            [62] => Array
+                (
+                )
+
+        )
+
+    [added_product_size] => M
+)
+
+[19-Aug-2025 04:25:04 UTC] Attempting to get database connection...
+[19-Aug-2025 04:25:04 UTC] Database connection successful
+[19-Aug-2025 04:25:04 UTC] Database test query successful
+[19-Aug-2025 04:25:04 UTC] Creating reviews table...
+[19-Aug-2025 04:25:04 UTC] Reviews table created/verified successfully
+[19-Aug-2025 04:25:04 UTC] Input validation - transaction_id: EDI981, item_id: 349, rating: 5
+[19-Aug-2025 04:25:04 UTC] Input validation passed
+[19-Aug-2025 04:25:04 UTC] User_profiles table exists: true
+[19-Aug-2025 04:25:04 UTC] User_profiles columns: id, user_id, username, name, birth_date, gender, profile_photo
+[19-Aug-2025 04:25:04 UTC] Getting product data...
+[19-Aug-2025 04:25:04 UTC] Using query: SELECT 
+                                ti.id_produk, 
+                                COALESCE(up.username, up.name, t.nama_lengkap, CONCAT('User_', t.id_user)) as username
+                            FROM transaksi_items ti
+                            JOIN transaksi t ON ti.id_transaksi = t.id_transaksi
+                            LEFT JOIN user_profiles up ON t.id_user = up.user_id
+                            WHERE ti.id_transaksi = ? AND ti.id_item = ? AND t.id_user = ?
+[19-Aug-2025 04:25:04 UTC] Binding parameters: transaction_id=EDI981, item_id=349, user_id=62
+[19-Aug-2025 04:25:04 UTC] Product query result: Array
+(
+    [id_produk] => 201
+    [username] => nadin_amizah
+)
+
+[19-Aug-2025 04:25:04 UTC] Product data retrieved - product_id: 201, username: nadin_amizah
+[19-Aug-2025 04:25:04 UTC] Checking existing review...
+[19-Aug-2025 04:25:04 UTC] Review exists check: false
+[19-Aug-2025 04:25:04 UTC] Inserting new review...
+[19-Aug-2025 04:25:04 UTC] Insert parameters: product_id=201, user_id=62, transaction_id=EDI981, item_id=349, username=nadin_amizah, rating=5
+[19-Aug-2025 04:25:04 UTC] Insert affected rows: 1
+[19-Aug-2025 04:25:04 UTC] SUCCESS: Review inserted successfully
+[19-Aug-2025 04:25:04 UTC] === Submit Rating Debug End ===
+[19-Aug-2025 05:00:14 UTC] === Submit Rating Debug ===
+[19-Aug-2025 05:00:14 UTC] POST data: Array
+(
+    [transaction_id] => QCQ393
+    [provider_id] => 42
+    [item_id] => 351
+    [costume_name] => Cosplay Kokushibo Demon Slayer
+    [rating] => 2
+    [review_text] => kurang bagus
+)
+
+[19-Aug-2025 05:00:14 UTC] Session data: Array
+(
+    [id_user] => 62
+    [email] => d1041201022@student.untan.ac.id
+    [id_level] => 4
+    [user_type] => akun_toko
+    [cart] => Array
+        (
+            [62] => Array
+                (
+                )
+
+        )
+
+    [added_product_size] => L
+)
+
+[19-Aug-2025 05:00:14 UTC] Attempting to get database connection...
+[19-Aug-2025 05:00:14 UTC] Database connection successful
+[19-Aug-2025 05:00:14 UTC] Database test query successful
+[19-Aug-2025 05:00:14 UTC] Creating reviews table...
+[19-Aug-2025 05:00:14 UTC] Reviews table created/verified successfully
+[19-Aug-2025 05:00:14 UTC] Input validation - transaction_id: QCQ393, item_id: 351, rating: 2
+[19-Aug-2025 05:00:14 UTC] Input validation passed
+[19-Aug-2025 05:00:14 UTC] User_profiles table exists: true
+[19-Aug-2025 05:00:14 UTC] User_profiles columns: id, user_id, username, name, birth_date, gender, profile_photo
+[19-Aug-2025 05:00:14 UTC] Getting product data...
+[19-Aug-2025 05:00:14 UTC] Using query: SELECT 
+                                ti.id_produk, 
+                                COALESCE(up.username, up.name, t.nama_lengkap, CONCAT('User_', t.id_user)) as username
+                            FROM transaksi_items ti
+                            JOIN transaksi t ON ti.id_transaksi = t.id_transaksi
+                            LEFT JOIN user_profiles up ON t.id_user = up.user_id
+                            WHERE ti.id_transaksi = ? AND ti.id_item = ? AND t.id_user = ?
+[19-Aug-2025 05:00:14 UTC] Binding parameters: transaction_id=QCQ393, item_id=351, user_id=62
+[19-Aug-2025 05:00:14 UTC] Product query result: Array
+(
+    [id_produk] => 196
+    [username] => nadin_amizah
+)
+
+[19-Aug-2025 05:00:14 UTC] Product data retrieved - product_id: 196, username: nadin_amizah
+[19-Aug-2025 05:00:14 UTC] Checking existing review...
+[19-Aug-2025 05:00:14 UTC] Review exists check: false
+[19-Aug-2025 05:00:14 UTC] Inserting new review...
+[19-Aug-2025 05:00:14 UTC] Insert parameters: product_id=196, user_id=62, transaction_id=QCQ393, item_id=351, username=nadin_amizah, rating=2
+[19-Aug-2025 05:00:14 UTC] Insert affected rows: 1
+[19-Aug-2025 05:00:14 UTC] SUCCESS: Review inserted successfully
+[19-Aug-2025 05:00:14 UTC] === Submit Rating Debug End ===
+[19-Aug-2025 11:18:17 UTC] === Submit Rating Debug ===
+[19-Aug-2025 11:18:17 UTC] POST data: Array
+(
+    [transaction_id] => QCQ393
+    [provider_id] => 42
+    [item_id] => 352
+    [costume_name] => Kostum adat bugis
+    [rating] => 3
+    [review_text] => ya bagus
+)
+
+[19-Aug-2025 11:18:17 UTC] Session data: Array
+(
+    [id_user] => 62
+    [email] => d1041201022@student.untan.ac.id
+    [id_level] => 4
+    [user_type] => akun_toko
+    [cart] => Array
+        (
+            [62] => Array
+                (
+                )
+
+        )
+
+    [added_product_size] => L
+)
+
+[19-Aug-2025 11:18:17 UTC] Attempting to get database connection...
+[19-Aug-2025 11:18:17 UTC] Database connection successful
+[19-Aug-2025 11:18:17 UTC] Database test query successful
+[19-Aug-2025 11:18:17 UTC] Creating reviews table...
+[19-Aug-2025 11:18:17 UTC] Reviews table created/verified successfully
+[19-Aug-2025 11:18:17 UTC] Input validation - transaction_id: QCQ393, item_id: 352, rating: 3
+[19-Aug-2025 11:18:17 UTC] Input validation passed
+[19-Aug-2025 11:18:17 UTC] User_profiles table exists: true
+[19-Aug-2025 11:18:17 UTC] User_profiles columns: id, user_id, username, name, birth_date, gender, profile_photo
+[19-Aug-2025 11:18:17 UTC] Getting product data...
+[19-Aug-2025 11:18:17 UTC] Using query: SELECT 
+                                ti.id_produk, 
+                                COALESCE(up.username, up.name, t.nama_lengkap, CONCAT('User_', t.id_user)) as username
+                            FROM transaksi_items ti
+                            JOIN transaksi t ON ti.id_transaksi = t.id_transaksi
+                            LEFT JOIN user_profiles up ON t.id_user = up.user_id
+                            WHERE ti.id_transaksi = ? AND ti.id_item = ? AND t.id_user = ?
+[19-Aug-2025 11:18:17 UTC] Binding parameters: transaction_id=QCQ393, item_id=352, user_id=62
+[19-Aug-2025 11:18:17 UTC] Product query result: Array
+(
+    [id_produk] => 195
+    [username] => nadin_amizah
+)
+
+[19-Aug-2025 11:18:17 UTC] Product data retrieved - product_id: 195, username: nadin_amizah
+[19-Aug-2025 11:18:17 UTC] Checking existing review...
+[19-Aug-2025 11:18:17 UTC] Review exists check: false
+[19-Aug-2025 11:18:17 UTC] Inserting new review...
+[19-Aug-2025 11:18:17 UTC] Insert parameters: product_id=195, user_id=62, transaction_id=QCQ393, item_id=352, username=nadin_amizah, rating=3
+[19-Aug-2025 11:18:17 UTC] Insert affected rows: 1
+[19-Aug-2025 11:18:17 UTC] SUCCESS: Review inserted successfully
+[19-Aug-2025 11:18:17 UTC] === Submit Rating Debug End ===
+[19-Aug-2025 17:25:41 UTC] === Submit Rating Debug ===
+[19-Aug-2025 17:25:41 UTC] POST data: Array
+(
+    [transaction_id] => MPG097
+    [provider_id] => 42
+    [item_id] => 355
+    [costume_name] => Cosplay Momobami Ririka Kakegurui
+    [rating] => 5
+    [review_text] => 
+)
+
+[19-Aug-2025 17:25:41 UTC] Session data: Array
+(
+    [id_user] => 62
+    [email] => d1041201022@student.untan.ac.id
+    [id_level] => 4
+    [user_type] => akun_toko
+    [cart] => Array
+        (
+            [62] => Array
+                (
+                )
+
+        )
+
+    [added_product_size] => M
+)
+
+[19-Aug-2025 17:25:41 UTC] Attempting to get database connection...
+[19-Aug-2025 17:25:41 UTC] Database connection successful
+[19-Aug-2025 17:25:41 UTC] Database test query successful
+[19-Aug-2025 17:25:41 UTC] Creating reviews table...
+[19-Aug-2025 17:25:41 UTC] Reviews table created/verified successfully
+[19-Aug-2025 17:25:41 UTC] Input validation - transaction_id: MPG097, item_id: 355, rating: 5
+[19-Aug-2025 17:25:41 UTC] Input validation passed
+[19-Aug-2025 17:25:41 UTC] User_profiles table exists: true
+[19-Aug-2025 17:25:41 UTC] User_profiles columns: id, user_id, username, name, birth_date, gender, profile_photo
+[19-Aug-2025 17:25:41 UTC] Getting product data...
+[19-Aug-2025 17:25:41 UTC] Using query: SELECT 
+                                ti.id_produk, 
+                                COALESCE(up.username, up.name, t.nama_lengkap, CONCAT('User_', t.id_user)) as username
+                            FROM transaksi_items ti
+                            JOIN transaksi t ON ti.id_transaksi = t.id_transaksi
+                            LEFT JOIN user_profiles up ON t.id_user = up.user_id
+                            WHERE ti.id_transaksi = ? AND ti.id_item = ? AND t.id_user = ?
+[19-Aug-2025 17:25:41 UTC] Binding parameters: transaction_id=MPG097, item_id=355, user_id=62
+[19-Aug-2025 17:25:41 UTC] Product query result: Array
+(
+    [id_produk] => 200
+    [username] => nadin_amizah
+)
+
+[19-Aug-2025 17:25:41 UTC] Product data retrieved - product_id: 200, username: nadin_amizah
+[19-Aug-2025 17:25:41 UTC] Checking existing review...
+[19-Aug-2025 17:25:41 UTC] Review exists check: false
+[19-Aug-2025 17:25:41 UTC] Inserting new review...
+[19-Aug-2025 17:25:41 UTC] Insert parameters: product_id=200, user_id=62, transaction_id=MPG097, item_id=355, username=nadin_amizah, rating=5
+[19-Aug-2025 17:25:41 UTC] Insert affected rows: 1
+[19-Aug-2025 17:25:41 UTC] SUCCESS: Review inserted successfully
+[19-Aug-2025 17:25:41 UTC] === Submit Rating Debug End ===
+[19-Aug-2025 17:48:51 UTC] === Submit Rating Debug ===
+[19-Aug-2025 17:48:51 UTC] POST data: Array
+(
+    [transaction_id] => KCL637
+    [provider_id] => 42
+    [item_id] => 358
+    [costume_name] => Cosplay Tomioka Giyuu Demon Slayer
+    [rating] => 4
+    [review_text] => bagus
+)
+
+[19-Aug-2025 17:48:51 UTC] Session data: Array
+(
+    [id_user] => 62
+    [email] => d1041201022@student.untan.ac.id
+    [id_level] => 4
+    [user_type] => akun_toko
+    [cart] => Array
+        (
+            [62] => Array
+                (
+                )
+
+        )
+
+    [added_product_size] => L
+)
+
+[19-Aug-2025 17:48:51 UTC] Attempting to get database connection...
+[19-Aug-2025 17:48:51 UTC] Database connection successful
+[19-Aug-2025 17:48:51 UTC] Database test query successful
+[19-Aug-2025 17:48:51 UTC] Creating reviews table...
+[19-Aug-2025 17:48:51 UTC] Reviews table created/verified successfully
+[19-Aug-2025 17:48:51 UTC] Input validation - transaction_id: KCL637, item_id: 358, rating: 4
+[19-Aug-2025 17:48:51 UTC] Input validation passed
+[19-Aug-2025 17:48:51 UTC] User_profiles table exists: true
+[19-Aug-2025 17:48:51 UTC] User_profiles columns: id, user_id, username, name, birth_date, gender, profile_photo
+[19-Aug-2025 17:48:51 UTC] Getting product data...
+[19-Aug-2025 17:48:51 UTC] Using query: SELECT 
+                                ti.id_produk, 
+                                COALESCE(up.username, up.name, t.nama_lengkap, CONCAT('User_', t.id_user)) as username
+                            FROM transaksi_items ti
+                            JOIN transaksi t ON ti.id_transaksi = t.id_transaksi
+                            LEFT JOIN user_profiles up ON t.id_user = up.user_id
+                            WHERE ti.id_transaksi = ? AND ti.id_item = ? AND t.id_user = ?
+[19-Aug-2025 17:48:51 UTC] Binding parameters: transaction_id=KCL637, item_id=358, user_id=62
+[19-Aug-2025 17:48:51 UTC] Product query result: Array
+(
+    [id_produk] => 192
+    [username] => nadin_amizah
+)
+
+[19-Aug-2025 17:48:51 UTC] Product data retrieved - product_id: 192, username: nadin_amizah
+[19-Aug-2025 17:48:51 UTC] Checking existing review...
+[19-Aug-2025 17:48:51 UTC] Review exists check: false
+[19-Aug-2025 17:48:51 UTC] Inserting new review...
+[19-Aug-2025 17:48:51 UTC] Insert parameters: product_id=192, user_id=62, transaction_id=KCL637, item_id=358, username=nadin_amizah, rating=4
+[19-Aug-2025 17:48:51 UTC] Insert affected rows: 1
+[19-Aug-2025 17:48:51 UTC] SUCCESS: Review inserted successfully
+[19-Aug-2025 17:48:51 UTC] === Submit Rating Debug End ===
+[20-Aug-2025 05:25:58 UTC] === Submit Rating Debug ===
+[20-Aug-2025 05:25:58 UTC] POST data: Array
+(
+    [transaction_id] => IWE398
+    [provider_id] => 42
+    [item_id] => 356
+    [costume_name] => Cosplay Momobami Ririka Kakegurui
+    [rating] => 4
+    [review_text] => bagus
+)
+
+[20-Aug-2025 05:25:58 UTC] Session data: Array
+(
+    [id_user] => 62
+    [email] => d1041201022@student.untan.ac.id
+    [id_level] => 4
+    [user_type] => akun_toko
+    [cart] => Array
+        (
+            [62] => Array
+                (
+                )
+
+        )
+
+    [added_product_size] => L
+)
+
+[20-Aug-2025 05:25:58 UTC] Attempting to get database connection...
+[20-Aug-2025 05:25:58 UTC] Database connection successful
+[20-Aug-2025 05:25:58 UTC] Database test query successful
+[20-Aug-2025 05:25:58 UTC] Creating reviews table...
+[20-Aug-2025 05:25:58 UTC] Reviews table created/verified successfully
+[20-Aug-2025 05:25:58 UTC] Input validation - transaction_id: IWE398, item_id: 356, rating: 4
+[20-Aug-2025 05:25:58 UTC] Input validation passed
+[20-Aug-2025 05:25:58 UTC] User_profiles table exists: true
+[20-Aug-2025 05:25:58 UTC] User_profiles columns: id, user_id, username, name, birth_date, gender, profile_photo
+[20-Aug-2025 05:25:58 UTC] Getting product data...
+[20-Aug-2025 05:25:58 UTC] Using query: SELECT 
+                                ti.id_produk, 
+                                COALESCE(up.username, up.name, t.nama_lengkap, CONCAT('User_', t.id_user)) as username
+                            FROM transaksi_items ti
+                            JOIN transaksi t ON ti.id_transaksi = t.id_transaksi
+                            LEFT JOIN user_profiles up ON t.id_user = up.user_id
+                            WHERE ti.id_transaksi = ? AND ti.id_item = ? AND t.id_user = ?
+[20-Aug-2025 05:25:58 UTC] Binding parameters: transaction_id=IWE398, item_id=356, user_id=62
+[20-Aug-2025 05:25:58 UTC] Product query result: Array
+(
+    [id_produk] => 200
+    [username] => nadin_amizah
+)
+
+[20-Aug-2025 05:25:58 UTC] Product data retrieved - product_id: 200, username: nadin_amizah
+[20-Aug-2025 05:25:58 UTC] Checking existing review...
+[20-Aug-2025 05:25:58 UTC] Review exists check: false
+[20-Aug-2025 05:25:58 UTC] Inserting new review...
+[20-Aug-2025 05:25:58 UTC] Insert parameters: product_id=200, user_id=62, transaction_id=IWE398, item_id=356, username=nadin_amizah, rating=4
+[20-Aug-2025 05:25:58 UTC] Insert affected rows: 1
+[20-Aug-2025 05:25:58 UTC] SUCCESS: Review inserted successfully
+[20-Aug-2025 05:25:58 UTC] === Submit Rating Debug End ===
+[08-Sep-2025 14:09:18 UTC] === Submit Rating Debug ===
+[08-Sep-2025 14:09:18 UTC] POST data: Array
+(
+    [transaction_id] => HYP959
+    [provider_id] => 42
+    [item_id] => 469
+    [costume_name] => Kostum Adat Bali untuk pria
+    [rating] => 5
+    [review_text] => 
+)
+
+[08-Sep-2025 14:09:18 UTC] Session data: Array
+(
+    [id_user] => 61
+    [email] => d1031201023@student.untan.ac.id
+    [id_level] => 4
+    [user_type] => akun_toko
+    [cart] => Array
+        (
+            [61] => Array
+                (
+                )
+
+        )
+
+    [added_product_size] => L
+)
+
+[08-Sep-2025 14:09:18 UTC] Attempting to get database connection...
+[08-Sep-2025 14:09:18 UTC] Database connection successful
+[08-Sep-2025 14:09:18 UTC] Database test query successful
+[08-Sep-2025 14:09:18 UTC] Creating reviews table...
+[08-Sep-2025 14:09:18 UTC] Reviews table created/verified successfully
+[08-Sep-2025 14:09:18 UTC] Input validation - transaction_id: HYP959, item_id: 469, rating: 5
+[08-Sep-2025 14:09:18 UTC] Input validation passed
+[08-Sep-2025 14:09:18 UTC] User_profiles table exists: true
+[08-Sep-2025 14:09:18 UTC] User_profiles columns: id, user_id, username, name, birth_date, gender, profile_photo
+[08-Sep-2025 14:09:18 UTC] Getting product data...
+[08-Sep-2025 14:09:18 UTC] Using query: SELECT 
+                                ti.id_produk, 
+                                COALESCE(up.username, up.name, t.nama_lengkap, CONCAT('User_', t.id_user)) as username
+                            FROM transaksi_items ti
+                            JOIN transaksi t ON ti.id_transaksi = t.id_transaksi
+                            LEFT JOIN user_profiles up ON t.id_user = up.user_id
+                            WHERE ti.id_transaksi = ? AND ti.id_item = ? AND t.id_user = ?
+[08-Sep-2025 14:09:18 UTC] Binding parameters: transaction_id=HYP959, item_id=469, user_id=61
+[08-Sep-2025 14:09:18 UTC] Product query result: Array
+(
+    [id_produk] => 199
+    [username] => pebiulejii
+)
+
+[08-Sep-2025 14:09:18 UTC] Product data retrieved - product_id: 199, username: pebiulejii
+[08-Sep-2025 14:09:18 UTC] Checking existing review...
+[08-Sep-2025 14:09:18 UTC] Review exists check: false
+[08-Sep-2025 14:09:18 UTC] Inserting new review...
+[08-Sep-2025 14:09:18 UTC] Insert parameters: product_id=199, user_id=61, transaction_id=HYP959, item_id=469, username=pebiulejii, rating=5
+[08-Sep-2025 14:09:18 UTC] Insert affected rows: 1
+[08-Sep-2025 14:09:18 UTC] SUCCESS: Review inserted successfully
+[08-Sep-2025 14:09:18 UTC] === Submit Rating Debug End ===
+[19-Oct-2025 16:45:20 UTC] === Submit Rating Debug ===
+[19-Oct-2025 16:45:20 UTC] POST data: Array
+(
+    [transaction_id] => XXY450
+    [provider_id] => 42
+    [item_id] => 564
+    [costume_name] => KOSTUM BABY
+    [rating] => 5
+    [review_text] => bagus
+)
+
+[19-Oct-2025 16:45:20 UTC] Session data: Array
+(
+    [terms_accepted] => 1
+    [id_user] => 61
+    [email] => d1031201023@student.untan.ac.id
+    [id_level] => 4
+    [user_type] => akun_toko
+    [cart] => Array
+        (
+            [61] => Array
+                (
+                    [215_XL] => Array
+                        (
+                            [product_id] => 215
+                            [quantity] => 1
+                            [size] => XL
+                        )
+
+                )
+
+        )
+
+)
+
+[19-Oct-2025 16:45:20 UTC] Attempting to get database connection...
+[19-Oct-2025 16:45:20 UTC] Database connection successful
+[19-Oct-2025 16:45:20 UTC] Database test query successful
+[19-Oct-2025 16:45:20 UTC] Creating reviews table...
+[19-Oct-2025 16:45:20 UTC] Reviews table created/verified successfully
+[19-Oct-2025 16:45:20 UTC] Input validation - transaction_id: XXY450, item_id: 564, rating: 5
+[19-Oct-2025 16:45:20 UTC] Input validation passed
+[19-Oct-2025 16:45:20 UTC] User_profiles table exists: true
+[19-Oct-2025 16:45:20 UTC] User_profiles columns: id, user_id, username, name, birth_date, gender, profile_photo
+[19-Oct-2025 16:45:20 UTC] Getting product data...
+[19-Oct-2025 16:45:20 UTC] Using query: SELECT 
+                                ti.id_produk, 
+                                COALESCE(up.username, up.name, t.nama_lengkap, CONCAT('User_', t.id_user)) as username
+                            FROM transaksi_items ti
+                            JOIN transaksi t ON ti.id_transaksi = t.id_transaksi
+                            LEFT JOIN user_profiles up ON t.id_user = up.user_id
+                            WHERE ti.id_transaksi = ? AND ti.id_item = ? AND t.id_user = ?
+[19-Oct-2025 16:45:20 UTC] Binding parameters: transaction_id=XXY450, item_id=564, user_id=61
+[19-Oct-2025 16:45:20 UTC] Product query result: Array
+(
+    [id_produk] => 217
+    [username] => pebiulejii
+)
+
+[19-Oct-2025 16:45:20 UTC] Product data retrieved - product_id: 217, username: pebiulejii
+[19-Oct-2025 16:45:20 UTC] Checking existing review...
+[19-Oct-2025 16:45:20 UTC] Review exists check: false
+[19-Oct-2025 16:45:20 UTC] Inserting new review...
+[19-Oct-2025 16:45:20 UTC] Insert parameters: product_id=217, user_id=61, transaction_id=XXY450, item_id=564, username=pebiulejii, rating=5
+[19-Oct-2025 16:45:20 UTC] Insert affected rows: 1
+[19-Oct-2025 16:45:20 UTC] SUCCESS: Review inserted successfully
+[19-Oct-2025 16:45:20 UTC] === Submit Rating Debug End ===
+[19-Oct-2025 16:54:34 UTC] === Submit Rating Debug ===
+[19-Oct-2025 16:54:34 UTC] POST data: Array
+(
+    [transaction_id] => BHU989
+    [provider_id] => 42
+    [item_id] => 561
+    [costume_name] => KOSTUM BABY
+    [rating] => 1
+    [review_text] => jelek
+)
+
+[19-Oct-2025 16:54:34 UTC] Session data: Array
+(
+    [id_user] => 61
+    [email] => d1031201023@student.untan.ac.id
+    [id_level] => 4
+    [user_type] => akun_toko
+    [cart] => Array
+        (
+            [61] => Array
+                (
+                    [215_XL] => Array
+                        (
+                            [product_id] => 215
+                            [quantity] => 1
+                            [size] => XL
+                        )
+
+                )
+
+        )
+
+)
+
+[19-Oct-2025 16:54:34 UTC] Attempting to get database connection...
+[19-Oct-2025 16:54:34 UTC] Database connection successful
+[19-Oct-2025 16:54:34 UTC] Database test query successful
+[19-Oct-2025 16:54:34 UTC] Creating reviews table...
+[19-Oct-2025 16:54:34 UTC] Reviews table created/verified successfully
+[19-Oct-2025 16:54:34 UTC] Input validation - transaction_id: BHU989, item_id: 561, rating: 1
+[19-Oct-2025 16:54:34 UTC] Input validation passed
+[19-Oct-2025 16:54:34 UTC] User_profiles table exists: true
+[19-Oct-2025 16:54:34 UTC] User_profiles columns: id, user_id, username, name, birth_date, gender, profile_photo
+[19-Oct-2025 16:54:34 UTC] Getting product data...
+[19-Oct-2025 16:54:34 UTC] Using query: SELECT 
+                                ti.id_produk, 
+                                COALESCE(up.username, up.name, t.nama_lengkap, CONCAT('User_', t.id_user)) as username
+                            FROM transaksi_items ti
+                            JOIN transaksi t ON ti.id_transaksi = t.id_transaksi
+                            LEFT JOIN user_profiles up ON t.id_user = up.user_id
+                            WHERE ti.id_transaksi = ? AND ti.id_item = ? AND t.id_user = ?
+[19-Oct-2025 16:54:34 UTC] Binding parameters: transaction_id=BHU989, item_id=561, user_id=61
+[19-Oct-2025 16:54:34 UTC] Product query result: Array
+(
+    [id_produk] => 217
+    [username] => pebiulejii
+)
+
+[19-Oct-2025 16:54:34 UTC] Product data retrieved - product_id: 217, username: pebiulejii
+[19-Oct-2025 16:54:34 UTC] Checking existing review...
+[19-Oct-2025 16:54:34 UTC] Review exists check: false
+[19-Oct-2025 16:54:34 UTC] Inserting new review...
+[19-Oct-2025 16:54:34 UTC] Insert parameters: product_id=217, user_id=61, transaction_id=BHU989, item_id=561, username=pebiulejii, rating=1
+[19-Oct-2025 16:54:34 UTC] Insert affected rows: 1
+[19-Oct-2025 16:54:34 UTC] SUCCESS: Review inserted successfully
+[19-Oct-2025 16:54:34 UTC] === Submit Rating Debug End ===
+[23-Oct-2025 13:45:16 UTC] === Submit Rating Debug ===
+[23-Oct-2025 13:45:16 UTC] POST data: Array
+(
+    [transaction_id] => RLG631
+    [provider_id] => 42
+    [item_id] => 583
+    [costume_name] => kasihMu
+    [rating] => 3
+    [review_text] => lumayan bagus
+)
+
+[23-Oct-2025 13:45:16 UTC] Session data: Array
+(
+    [id_user] => 61
+    [email] => d1031201023@student.untan.ac.id
+    [id_level] => 4
+    [user_type] => akun_toko
+    [cart] => Array
+        (
+            [61] => Array
+                (
+                )
+
+        )
+
+    [terms_accepted] => 1
+    [added_product_size] => M
+)
+
+[23-Oct-2025 13:45:16 UTC] Attempting to get database connection...
+[23-Oct-2025 13:45:16 UTC] Database connection successful
+[23-Oct-2025 13:45:16 UTC] Database test query successful
+[23-Oct-2025 13:45:16 UTC] Creating reviews table...
+[23-Oct-2025 13:45:16 UTC] Reviews table created/verified successfully
+[23-Oct-2025 13:45:16 UTC] Input validation - transaction_id: RLG631, item_id: 583, rating: 3
+[23-Oct-2025 13:45:16 UTC] Input validation passed
+[23-Oct-2025 13:45:16 UTC] User_profiles table exists: true
+[23-Oct-2025 13:45:16 UTC] User_profiles columns: id, user_id, username, name, birth_date, gender, profile_photo
+[23-Oct-2025 13:45:16 UTC] Getting product data...
+[23-Oct-2025 13:45:16 UTC] Using query: SELECT 
+                                ti.id_produk, 
+                                COALESCE(up.username, up.name, t.nama_lengkap, CONCAT('User_', t.id_user)) as username
+                            FROM transaksi_items ti
+                            JOIN transaksi t ON ti.id_transaksi = t.id_transaksi
+                            LEFT JOIN user_profiles up ON t.id_user = up.user_id
+                            WHERE ti.id_transaksi = ? AND ti.id_item = ? AND t.id_user = ?
+[23-Oct-2025 13:45:16 UTC] Binding parameters: transaction_id=RLG631, item_id=583, user_id=61
+[23-Oct-2025 13:45:16 UTC] Product query result: Array
+(
+    [id_produk] => 214
+    [username] => pebiulejii
+)
+
+[23-Oct-2025 13:45:16 UTC] Product data retrieved - product_id: 214, username: pebiulejii
+[23-Oct-2025 13:45:16 UTC] Checking existing review...
+[23-Oct-2025 13:45:16 UTC] Review exists check: false
+[23-Oct-2025 13:45:16 UTC] Inserting new review...
+[23-Oct-2025 13:45:16 UTC] Insert parameters: product_id=214, user_id=61, transaction_id=RLG631, item_id=583, username=pebiulejii, rating=3
+[23-Oct-2025 13:45:16 UTC] Insert affected rows: 1
+[23-Oct-2025 13:45:16 UTC] SUCCESS: Review inserted successfully
+[23-Oct-2025 13:45:16 UTC] === Submit Rating Debug End ===
+[14-Nov-2025 10:00:25 UTC] === Submit Rating Debug ===
+[14-Nov-2025 10:00:25 UTC] POST data: Array
+(
+    [transaction_id] => JMR029
+    [provider_id] => 42
+    [item_id] => 598
+    [costume_name] => KOSTUM BABY
+    [rating] => 3
+    [review_text] => pasilyooooo
+)
+
+[14-Nov-2025 10:00:25 UTC] Session data: Array
+(
+    [id_user] => 87
+    [email] => inidayrio@gmail.com
+    [id_level] => 4
+    [user_type] => akun_toko
+    [cart] => Array
+        (
+            [87] => Array
+                (
+                )
+
+        )
+
+    [added_product_size] => M
+    [terms_accepted] => 1
+    [added_product_name] => KOSTUM BABY
+)
+
+[14-Nov-2025 10:00:25 UTC] Attempting to get database connection...
+[14-Nov-2025 10:00:25 UTC] Database connection successful
+[14-Nov-2025 10:00:25 UTC] Database test query successful
+[14-Nov-2025 10:00:25 UTC] Creating reviews table...
+[14-Nov-2025 10:00:25 UTC] Reviews table created/verified successfully
+[14-Nov-2025 10:00:25 UTC] Input validation - transaction_id: JMR029, item_id: 598, rating: 3
+[14-Nov-2025 10:00:25 UTC] Input validation passed
+[14-Nov-2025 10:00:25 UTC] User_profiles table exists: true
+[14-Nov-2025 10:00:25 UTC] User_profiles columns: id, user_id, username, name, birth_date, gender, profile_photo
+[14-Nov-2025 10:00:25 UTC] Getting product data...
+[14-Nov-2025 10:00:25 UTC] Using query: SELECT 
+                                ti.id_produk, 
+                                COALESCE(up.username, up.name, t.nama_lengkap, CONCAT('User_', t.id_user)) as username
+                            FROM transaksi_items ti
+                            JOIN transaksi t ON ti.id_transaksi = t.id_transaksi
+                            LEFT JOIN user_profiles up ON t.id_user = up.user_id
+                            WHERE ti.id_transaksi = ? AND ti.id_item = ? AND t.id_user = ?
+[14-Nov-2025 10:00:25 UTC] Binding parameters: transaction_id=JMR029, item_id=598, user_id=87
+[14-Nov-2025 10:00:25 UTC] Product query result: Array
+(
+    [id_produk] => 217
+    [username] => rio
+)
+
+[14-Nov-2025 10:00:25 UTC] Product data retrieved - product_id: 217, username: rio
+[14-Nov-2025 10:00:25 UTC] Checking existing review...
+[14-Nov-2025 10:00:25 UTC] Review exists check: false
+[14-Nov-2025 10:00:25 UTC] Inserting new review...
+[14-Nov-2025 10:00:25 UTC] Insert parameters: product_id=217, user_id=87, transaction_id=JMR029, item_id=598, username=rio, rating=3
+[14-Nov-2025 10:00:25 UTC] Insert affected rows: 1
+[14-Nov-2025 10:00:25 UTC] SUCCESS: Review inserted successfully
+[14-Nov-2025 10:00:25 UTC] === Submit Rating Debug End ===
+[16-Nov-2025 12:39:08 UTC] === Submit Rating Debug ===
+[16-Nov-2025 12:39:08 UTC] POST data: Array
+(
+    [transaction_id] => SDY202
+    [provider_id] => 89
+    [item_id] => 604
+    [costume_name] => Kebaya wanita
+    [rating] => 4
+    [review_text] => tak ada yg lain
+)
+
+[16-Nov-2025 12:39:08 UTC] Session data: Array
+(
+    [id_user] => 87
+    [email] => inidayrio@gmail.com
+    [id_level] => 4
+    [user_type] => akun_toko
+    [cart] => Array
+        (
+            [87] => Array
+                (
+                )
+
+        )
+
+    [added_product_size] => L
+    [terms_accepted] => 1
+)
+
+[16-Nov-2025 12:39:08 UTC] Attempting to get database connection...
+[16-Nov-2025 12:39:08 UTC] Database connection successful
+[16-Nov-2025 12:39:08 UTC] Database test query successful
+[16-Nov-2025 12:39:08 UTC] Creating reviews table...
+[16-Nov-2025 12:39:08 UTC] Reviews table created/verified successfully
+[16-Nov-2025 12:39:08 UTC] Input validation - transaction_id: SDY202, item_id: 604, rating: 4
+[16-Nov-2025 12:39:08 UTC] Input validation passed
+[16-Nov-2025 12:39:08 UTC] User_profiles table exists: true
+[16-Nov-2025 12:39:08 UTC] User_profiles columns: id, user_id, username, name, birth_date, gender, profile_photo
+[16-Nov-2025 12:39:08 UTC] Getting product data...
+[16-Nov-2025 12:39:08 UTC] Using query: SELECT 
+                                ti.id_produk, 
+                                COALESCE(up.username, up.name, t.nama_lengkap, CONCAT('User_', t.id_user)) as username
+                            FROM transaksi_items ti
+                            JOIN transaksi t ON ti.id_transaksi = t.id_transaksi
+                            LEFT JOIN user_profiles up ON t.id_user = up.user_id
+                            WHERE ti.id_transaksi = ? AND ti.id_item = ? AND t.id_user = ?
+[16-Nov-2025 12:39:08 UTC] Binding parameters: transaction_id=SDY202, item_id=604, user_id=87
+[16-Nov-2025 12:39:08 UTC] Product query result: Array
+(
+    [id_produk] => 221
+    [username] => rio
+)
+
+[16-Nov-2025 12:39:08 UTC] Product data retrieved - product_id: 221, username: rio
+[16-Nov-2025 12:39:08 UTC] Checking existing review...
+[16-Nov-2025 12:39:08 UTC] Review exists check: false
+[16-Nov-2025 12:39:08 UTC] Inserting new review...
+[16-Nov-2025 12:39:08 UTC] Insert parameters: product_id=221, user_id=87, transaction_id=SDY202, item_id=604, username=rio, rating=4
+[16-Nov-2025 12:39:08 UTC] Insert affected rows: 1
+[16-Nov-2025 12:39:08 UTC] SUCCESS: Review inserted successfully
+[16-Nov-2025 12:39:08 UTC] === Submit Rating Debug End ===

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link 1</title>
+    <style>
+            body {
+        font-family: Arial, sans-serif;
+    }
+
+    .form-header {
+        background-color: #f5f5f5; /* Warna latar belakang yang lebih terang */
+        padding: 20px; /* Padding untuk memberi ruang */
+        padding-bottom: 5px;
+        border-radius: 5px 5px 0 0; /* Sudut melengkung hanya di bagian atas */
+        margin-bottom: 0px; /* Menghapus celah antara header dan form section */
+        margin-right: -20px;
+        margin-left: -20px;
+        margin-top: -50px;
+        z-index: 1000;
+        border: 1px solid #ddd;
+
+    }
+
+    .form-title {
+        margin: 0; /* Hilangkan margin default */
+        font-size: 20px;
+        font-weight: bold;
+        color: #333; /* Warna teks */
+        font-family: monospace;
+        padding-bottom: 5px;
+        padding-top: -20px;
+    }
+    .form-section {
+        background-color: #fff;
+        padding: 20px;
+        padding-top: 50px;
+        border-radius: 5px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        margin-left : -35px;
+        margin-top: 0px;  /* Pertahankan margin atas */
+        margin-right: 0;
+        margin-bottom: -35px;  
+    }
+    .card {
+        margin-bottom: 20px;
+        margin-top: 40px;
+        
+    }
+    .card-text {
+        color: white;
+        font-weight: bold;
+        text-align : center;
+    }
+    .table-container {
+        margin-top: 20px;
+        margin-bottom: 20px;
+        border: 5px solid #ddd;
+        border-radius: 4px;
+        padding: 15px;
+        background-color: #80AF81;
+    }
+
+    .table-container2 {
+        margin-top: 20px;
+        margin-bottom: 20px;
+        border: 5px solid #ddd;
+        border-radius: 4px;
+        padding: 15px;
+        background-color: #E9C46A;
+    }
+    .table-container3 {
+        margin-top: 20px;
+        margin-bottom: 20px;
+        border: 5px solid #ddd;
+        border-radius: 4px;
+        padding: 15px;
+        background-color: #9B7EBD;
+    }
+    .table-container4 {
+        margin-top: 20px;
+        margin-bottom: 20px;
+        border: 5px solid #ddd;
+        border-radius: 4px;
+        padding: 15px;
+        background-color: #7AB2D3;
+    }
+    .table-title {
+        font-size: 30px;
+        font-weight: bold;
+        margin-bottom: 10px;
+        text-align : center;
+        color: black;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 10px;
+        
+    }
+    .body1 {
+        background-color : #D6EFD8; 
+    }
+    .head1 {
+        background-color: #9CDBA6;
+    }
+    table th, table td {
+        border: 1px solid black;
+        padding: 8px;
+        text-align: center;
+    }
+
+    .scrollable {
+        max-height: 400px;
+        overflow-y: auto;
+    }
+        </style>
+</head>
+<body>
+    <?php include 'navbar.php'; ?>
+    <div class="container">
+        <?php include 'sidebar.php'; ?>
+        <main class="main-content">
+            <!-- Konten untuk Link 1 -->
+            <div class="form-section mt-4">
+                <div class="form-header">
+                    <h2 class="form-title">Dashboard</h2>
+                </div>
+                <div class="row">
+                    <!-- Card 1 -->
+                    <div class="col-md-3">
+                        <div class="card text-white" style="background-color : #80AF81;">
+                            <div class="card-body text-center">
+                                <i class="fa fa-chart-bar fa-2x mb-3"></i> <!-- Ikon Total Transaksi -->
+                                <h5 class="card-title">$244</h5>
+                                <p class="card-text">Total Transaksi</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="col-md-3">
+                        <div class="card text-white" style="background-color: #E9C46A;">
+                            <div class="card-body text-center">
+                                <i class="fa fa-shopping-cart fa-2x mb-3"></i> <!-- Ikon Peminjaman Aktif -->
+                                <h5 class="card-title">$199.4</h5>
+                                <p class="card-text">Peminjaman Aktif</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="col-md-3">
+                        <div class="card text-white" style="background-color: #9B7EBD;">
+                            <div class="card-body text-center">
+                                <i class="fa fa-wallet fa-2x mb-3"></i> <!-- Ikon Total Penghasilan -->
+                                <h5 class="card-title">900</h5>
+                                <p class="card-text">Total Penghasilan</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="col-md-3">
+                        <div class="card text-white" style="background-color: #7AB2D3;">
+                            <div class="card-body text-center">
+                                <i class="fa fa-boxes fa-2x mb-3"></i> <!-- Ikon Barang Tersedia -->
+                                <h5 class="card-title">500</h5>
+                                <p class="card-text">Barang Tersedia</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Tabel Total Transaksi -->
+                <div class="table-container">
+                    <div class="table-title">TOTAL TRANSAKSI</div>
+                    <div class="scrollable">
+                        <table>
+                            <thead class="head1">
+                                <tr>
+                                    <th>No</th>
+                                    <th>Nama Penyewa</th>
+                                    <th>Kostum</th>
+                                    <th>Jumlah</th>
+                                    <th>Harga</th>
+                                    <th>Tanggal Sewa</th>
+                                    <th>Lama Sewa</th>
+                                    <th>Tanggal Kembali</th>
+                                    <th>Denda</th>
+                                    <th>Total Harga</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody class="body1">
+                                <tr><td>1</td><td>John Doe</td><td>Adat Dayak Perempuan</td><td>1</td><td>300.000</td><td>2024-11-01</td><td>3 hari</td><td>2024-11-04</td><td>-</td><td>300.000</td><td>Selesai</td></tr>
+                                <tr><td>2</td><td>Jane Smith</td><td>Samurai Armor</td><td>1</td><td>150.000</td><td>2024-11-03</td><td>2 hari</td><td>2024-11-05</td><td>-</td><td>150.000</td><td>Selesai</td></tr>
+                                <tr><td>6</td><td>Ahmad Fauzi</td><td>Baju Adat Betawi</td><td>1</td><td>250.000</td><td>2024-11-10</td><td>3 hari</td><td>2024-11-13</td><td>-</td><td>250.000</td><td>Selesai</td></tr>
+                                <tr><td>7</td><td>Siti Nurhaliza</td><td>Kostum Penyihir</td><td>2</td><td>250.000</td><td>2024-11-11</td><td>5 hari</td><td>2024-11-18</td><td>100.000</td><td>350.000</td><td>Selesai</td></tr>
+                                <tr><td>8</td><td>Rizky Ramadhan</td><td>Kostum Spiderman</td><td>1</td><td>350.000</td><td>2024-11-12</td><td>2 hari</td><td>2024-11-14</td><td>-</td><td>350.000</td><td>Selesai</td></tr>
+                                <tr><td>9</td><td>Mira Anggraini</td><td>Kostum India</td><td>1</td><td>200.000</td><td>2024-11-13</td><td>4 hari</td><td>2024-11-17</td><td>-</td><td>200.000</td><td>Dibatalkan</td></tr>
+                                <tr><td>10</td><td>Andi Saputra</td><td>Kostum Astronaut</td><td>1</td><td>450.000</td><td>2024-11-14</td><td>6 hari</td><td>2024-11-21</td><td>50.000</td><td>500.000</td><td>Selesai</td></tr>
+                                <tr><td>11</td><td>Desi Purnama</td><td>Kostum Mermaid</td><td>1</td><td>400.000</td><td>2024-11-15</td><td>3 hari</td><td>2024-11-18</td><td>-</td><td>400.000</td><td>Selesai</td></tr>
+                                <tr><td>12</td><td>Budi Santoso</td><td>Kostum Robot</td><td>1</td><td>200.000</td><td>2024-11-16</td><td>5 hari</td><td>2024-11-23</td><td>100.000</td><td>300.000</td><td>Selesai</td></tr>
+                                <tr><td colspan="9" style="text-align: center; font-weight:bold; background-color: #9CDBA6;">TOTAL TRANSAKSI</td>
+                                    <td style="font-weight: bold;">2.950.000</td>
+                                    <td></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+<script>
+    // JavaScript untuk halaman Link 1
+console.log('Link 1 page loaded');
+
+// Contoh fungsi yang mungkin Anda butuhkan
+function exampleFunction() {
+    alert('This is an example function for Link 1');
+}
+
+// Panggil fungsi saat halaman dimuat
+exampleFunction();
+</script>
+</body>
+</html>

@@ -1,0 +1,328 @@
+[2025-05-09 18:51:27] Received POST: Array
+(
+    [product_id] => 161
+    [product_name] => sal
+    [quantity] => 1
+)
+
+[2025-05-09 18:56:08] Received data:
+POST: Array
+(
+    [product_id] => 161
+    [product_name] => sal
+    [quantity] => 1
+)
+
+SESSION: Array
+(
+    [id_user] => 41
+    [email] => leekesyaaaa@gmail.com
+    [id_level] => 2
+    [user_type] => akun_toko
+    [error] => Password salah.
+    [cart] => Array
+        (
+            [41] => Array
+                (
+                )
+
+        )
+
+)
+
+[2025-05-09 18:56:08] Received data:
+POST: Array
+(
+    [product_id] => 161
+    [product_name] => sal
+    [quantity] => 1
+)
+
+SESSION: Array
+(
+    [id_user] => 41
+    [email] => leekesyaaaa@gmail.com
+    [id_level] => 2
+    [user_type] => akun_toko
+    [error] => Password salah.
+    [cart] => Array
+        (
+            [41] => Array
+                (
+                )
+
+        )
+
+)
+
+[2025-05-09 18:56:18] Received data:
+POST: Array
+(
+    [product_id] => 161
+    [product_name] => sal
+    [quantity] => 1
+)
+
+SESSION: Array
+(
+    [id_user] => 41
+    [email] => leekesyaaaa@gmail.com
+    [id_level] => 2
+    [user_type] => akun_toko
+    [error] => Password salah.
+    [cart] => Array
+        (
+            [41] => Array
+                (
+                )
+
+        )
+
+)
+
+[2025-05-09 18:56:18] Received data:
+POST: Array
+(
+    [product_id] => 161
+    [product_name] => sal
+    [quantity] => 1
+)
+
+SESSION: Array
+(
+    [id_user] => 41
+    [email] => leekesyaaaa@gmail.com
+    [id_level] => 2
+    [user_type] => akun_toko
+    [error] => Password salah.
+    [cart] => Array
+        (
+            [41] => Array
+                (
+                )
+
+        )
+
+)
+
+[2025-05-09 18:59:57] Request Data:
+Array
+(
+    [POST] => Array
+        (
+            [product_id] => 161
+            [product_name] => sal
+            [add_to_cart] => 1
+            [quantity] => 1
+        )
+
+    [SESSION] => Array
+        (
+            [id_user] => 41
+            [email] => leekesyaaaa@gmail.com
+            [id_level] => 2
+            [user_type] => akun_toko
+            [error] => Password salah.
+            [cart] => Array
+                (
+                    [41] => Array
+                        (
+                        )
+
+                )
+
+        )
+
+)
+
+[2025-05-09 18:59:57] Request Data:
+Array
+(
+    [POST] => Array
+        (
+            [product_id] => 161
+            [product_name] => sal
+            [add_to_cart] => 1
+            [quantity] => 1
+        )
+
+    [SESSION] => Array
+        (
+            [id_user] => 41
+            [email] => leekesyaaaa@gmail.com
+            [id_level] => 2
+            [user_type] => akun_toko
+            [error] => Password salah.
+            [cart] => Array
+                (
+                    [41] => Array
+                        (
+                            [161] => 1
+                        )
+
+                )
+
+        )
+
+)
+
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
+Start index.php execution
+Session status: 2
+Session ID: tk525lm2dijo6bamoqt59pkgnr
+User ID: 41
+cart_functions.php included successfully
+Database connection: Success
